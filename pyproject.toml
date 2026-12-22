@@ -31,7 +31,7 @@ dependencies = [
   "passlib[bcrypt]==1.7.4",
   "cryptography==50.0.1",
   "qrcode[pil]==8.2",
-  "Pillow==11.3.0",
+  "Pillow==12.3.0",
   "yt-dlp[default]==2026.8.19",
   "pysrt==1.1.2",
   "webrtcvad-wheels==2.0.14",
